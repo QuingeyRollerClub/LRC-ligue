@@ -1,0 +1,296 @@
+{
+ "format": 1,
+ "date": "2026-12-17T16:46:05.457Z",
+ "saison": "2026/2027",
+ "calendrier": [
+  {
+   "id": "e0",
+   "d": "2026-09-12",
+   "f": "2026-09-13",
+   "t": "Marathon de Troyes",
+   "l": "",
+   "k": "mara",
+   "c": false
+  },
+  {
+   "id": "e1",
+   "d": "2026-09-20",
+   "f": "2026-09-20",
+   "t": "Kids chrono",
+   "l": "Quingey",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "e2",
+   "d": "2026-10-11",
+   "f": "2026-10-11",
+   "t": "Marathon des Grands Crus",
+   "l": "Dijon",
+   "k": "mara",
+   "c": false
+  },
+  {
+   "id": "e3",
+   "d": "2026-10-18",
+   "f": "2026-10-18",
+   "t": "6h de Troyes",
+   "l": "",
+   "k": "h6",
+   "c": false
+  },
+  {
+   "id": "e4",
+   "d": "2026-11-01",
+   "f": "2026-11-01",
+   "t": "Kid’s Course",
+   "l": "QRC",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "e5",
+   "d": "2026-11-08",
+   "f": "2026-11-08",
+   "t": "Kid’s Course",
+   "l": "Héricourt",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "e6",
+   "d": "2026-11-15",
+   "f": "2026-11-15",
+   "t": "Indoor",
+   "l": "Louhans",
+   "k": "indoor",
+   "c": false
+  },
+  {
+   "id": "e7",
+   "d": "2026-11-22",
+   "f": "2026-11-22",
+   "t": "Indoor",
+   "l": "ASEB",
+   "k": "indoor",
+   "c": false
+  },
+  {
+   "id": "e8",
+   "d": "2026-11-29",
+   "f": "2026-11-29",
+   "t": "Kid’s Cross",
+   "l": "Dijon",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "e9",
+   "d": "2026-11-29",
+   "f": "2026-11-29",
+   "t": "Stage CJJ",
+   "l": "lieu à confirmer",
+   "k": "stage",
+   "c": true
+  },
+  {
+   "id": "e10",
+   "d": "2026-12-05",
+   "f": "2026-12-05",
+   "t": "Stage CJJ",
+   "l": "Héricourt (option)",
+   "k": "stage",
+   "c": false
+  },
+  {
+   "id": "e11",
+   "d": "2026-12-06",
+   "f": "2026-12-06",
+   "t": "Kid’s Course",
+   "l": "ASEB",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "e12",
+   "d": "2026-12-12",
+   "f": "2026-12-13",
+   "t": "Interzone",
+   "l": "Dijon",
+   "k": "indoor",
+   "c": false
+  },
+  {
+   "id": "e13",
+   "d": "2026-12-18",
+   "f": "2026-12-18",
+   "t": "Kid’s Décathlon",
+   "l": "18h30-21h, Décathlon Besançon",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "e14",
+   "d": "2027-01-10",
+   "f": "2027-01-10",
+   "t": "Stage Poussins / Benjamins",
+   "l": "Besançon",
+   "k": "stage",
+   "c": false
+  },
+  {
+   "id": "e15",
+   "d": "2027-01-16",
+   "f": "2027-01-17",
+   "t": "Interzone",
+   "l": "Voiron",
+   "k": "indoor",
+   "c": true
+  },
+  {
+   "id": "e16",
+   "d": "2027-01-24",
+   "f": "2027-01-24",
+   "t": "Indoor",
+   "l": "Nancy 2",
+   "k": "indoor",
+   "c": false
+  },
+  {
+   "id": "e17",
+   "d": "2027-01-31",
+   "f": "2027-01-31",
+   "t": "Indoor",
+   "l": "Héricourt",
+   "k": "indoor",
+   "c": false
+  },
+  {
+   "id": "e18",
+   "d": "2027-02-06",
+   "f": "2027-02-07",
+   "t": "Stage détection zone",
+   "l": "",
+   "k": "stage",
+   "c": false
+  },
+  {
+   "id": "e19",
+   "d": "2027-02-20",
+   "f": "2027-02-21",
+   "t": "France indoor",
+   "l": "Lourdes",
+   "k": "indoor",
+   "c": false
+  },
+  {
+   "id": "e20",
+   "d": "2027-02-28",
+   "f": "2027-02-28",
+   "t": "Stage CJJ",
+   "l": "Héricourt",
+   "k": "stage",
+   "c": true
+  },
+  {
+   "id": "e21",
+   "d": "2027-03-05",
+   "f": "2027-03-07",
+   "t": "Stage zone Est",
+   "l": "",
+   "k": "stage",
+   "c": false
+  },
+  {
+   "id": "e22",
+   "d": "2027-03-13",
+   "f": "2027-03-14",
+   "t": "CFRV",
+   "l": "Château-Gontier",
+   "k": "route",
+   "c": false
+  },
+  {
+   "id": "e23",
+   "d": "2027-03-21",
+   "f": "2027-03-21",
+   "t": "Stage équipe ligue",
+   "l": "Dijon",
+   "k": "stage",
+   "c": true
+  },
+  {
+   "id": "e24",
+   "d": "2027-03-27",
+   "f": "2027-03-28",
+   "t": "Les 3 Pistes",
+   "l": "Gujan-Mestras",
+   "k": "route",
+   "c": false
+  },
+  {
+   "id": "e25",
+   "d": "2027-04-03",
+   "f": "2027-04-04",
+   "t": "Coupe des ligues",
+   "l": "",
+   "k": "route",
+   "c": false
+  },
+  {
+   "id": "e26",
+   "d": "2027-04-11",
+   "f": "2027-04-11",
+   "t": "Open Piste",
+   "l": "Dijon",
+   "k": "route",
+   "c": false
+  },
+  {
+   "id": "e27",
+   "d": "2027-05-15",
+   "f": "2027-05-16",
+   "t": "France route",
+   "l": "",
+   "k": "route",
+   "c": false
+  },
+  {
+   "id": "e28",
+   "d": "2027-05-23",
+   "f": "2027-05-23",
+   "t": "Marathon de Rennes",
+   "l": "",
+   "k": "mara",
+   "c": false
+  },
+  {
+   "id": "e29",
+   "d": "2027-06-20",
+   "f": "2027-06-20",
+   "t": "Rollathlon 100",
+   "l": "",
+   "k": "mara",
+   "c": false
+  },
+  {
+   "id": "umxoxfqqa",
+   "d": "2027-04-25",
+   "f": "2027-04-25",
+   "t": "Kid's Chrono",
+   "l": "Quingey",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "umxoxgja8",
+   "d": "2027-05-23",
+   "f": "2027-05-23",
+   "t": "Kid's Décathlon",
+   "l": "Besançon",
+   "k": "kids",
+   "c": true
+  }
+ ],
+ "sigles": []
+}
