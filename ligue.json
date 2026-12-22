@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-17T16:46:05.457Z",
+ "date": "2026-12-22T18:55:54.000Z",
  "saison": "2026/2027",
  "calendrier": [
   {
@@ -175,6 +175,15 @@
    "c": false
   },
   {
+   "id": "c27a",
+   "d": "2027-02-14",
+   "f": "2027-02-14",
+   "t": "Kid’s Course",
+   "l": "Quingey",
+   "k": "kids",
+   "c": false
+  },
+  {
    "id": "e19",
    "d": "2027-02-20",
    "f": "2027-02-21",
@@ -202,12 +211,30 @@
    "c": false
   },
   {
+   "id": "c27b",
+   "d": "2027-03-07",
+   "f": "2027-03-07",
+   "t": "Kid’s Cross",
+   "l": "Lons-le-Saunier",
+   "k": "kids",
+   "c": false
+  },
+  {
    "id": "e22",
    "d": "2027-03-13",
    "f": "2027-03-14",
    "t": "CFRV",
    "l": "Château-Gontier",
    "k": "route",
+   "c": false
+  },
+  {
+   "id": "c27c",
+   "d": "2027-03-14",
+   "f": "2027-03-14",
+   "t": "Kid’s Course",
+   "l": "Pontarlier",
+   "k": "kids",
    "c": false
   },
   {
@@ -247,6 +274,24 @@
    "c": false
   },
   {
+   "id": "umxoxfqqa",
+   "d": "2027-04-25",
+   "f": "2027-04-25",
+   "t": "Kid's Chrono",
+   "l": "Quingey",
+   "k": "kids",
+   "c": false
+  },
+  {
+   "id": "c27d",
+   "d": "2027-05-01",
+   "f": "2027-05-02",
+   "t": "Régionaux route",
+   "l": "Piste de Dijon (1er ou 2 mai)",
+   "k": "route",
+   "c": true
+  },
+  {
    "id": "e27",
    "d": "2027-05-15",
    "f": "2027-05-16",
@@ -265,24 +310,6 @@
    "c": false
   },
   {
-   "id": "e29",
-   "d": "2027-06-20",
-   "f": "2027-06-20",
-   "t": "Rollathlon 100",
-   "l": "",
-   "k": "mara",
-   "c": false
-  },
-  {
-   "id": "umxoxfqqa",
-   "d": "2027-04-25",
-   "f": "2027-04-25",
-   "t": "Kid's Chrono",
-   "l": "Quingey",
-   "k": "kids",
-   "c": false
-  },
-  {
    "id": "umxoxgja8",
    "d": "2027-05-23",
    "f": "2027-05-23",
@@ -290,6 +317,33 @@
    "l": "Besançon",
    "k": "kids",
    "c": true
+  },
+  {
+   "id": "c27e",
+   "d": "2027-06-05",
+   "f": "2027-06-05",
+   "t": "Kid’s Course",
+   "l": "Piste de Dijon",
+   "k": "kids",
+   "c": true
+  },
+  {
+   "id": "c27f",
+   "d": "2027-06-06",
+   "f": "2027-06-06",
+   "t": "Régionaux piste",
+   "l": "Piste de Dijon",
+   "k": "route",
+   "c": true
+  },
+  {
+   "id": "e29",
+   "d": "2027-06-20",
+   "f": "2027-06-20",
+   "t": "Rollathlon 100",
+   "l": "",
+   "k": "mara",
+   "c": false
   }
  ],
  "sigles": []
